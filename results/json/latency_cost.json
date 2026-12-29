@@ -1,0 +1,10 @@
+{
+  "model_inference_bs1": 0.06214368715882301,
+  "model_inference_bs8": 0.01631319150328636,
+  "model_inference_bs32": 0.017315033823251724,
+  "feature_extraction_per_sample": 0.0012812279164791107,
+  "gate_total_per_sample_approx": 0.033907610923051834,
+  "target_gate_saved_simulations": 3543,
+  "assumed_high_fidelity_cost_seconds": 300,
+  "estimated_saved_simulation_hours": 295.25
+}

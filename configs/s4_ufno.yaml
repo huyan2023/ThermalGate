@@ -1,0 +1,9 @@
+model: UFNO
+data: level4
+task: train
+root_path: data/OpenTherm
+checkpoints: checkpoints/checkpoints_ufno_s0
+seed: 0
+epochs: 100
+batch_size: 20
+device: cuda

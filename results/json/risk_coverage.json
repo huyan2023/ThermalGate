@@ -1,0 +1,109 @@
+{
+  "failure_auroc": 0.6460965119949494,
+  "failure_auroc_ci95": [
+    0.621778698485618,
+    0.6737987135138617
+  ],
+  "curve": [
+    {
+      "coverage": 0.05,
+      "accepted_violation_rate": 0.06129032258064516,
+      "accepted_mae": 0.18986670672893524
+    },
+    {
+      "coverage": 0.1,
+      "accepted_violation_rate": 0.043548387096774194,
+      "accepted_mae": 0.17185848951339722
+    },
+    {
+      "coverage": 0.15,
+      "accepted_violation_rate": 0.03763440860215054,
+      "accepted_mae": 0.1652088165283203
+    },
+    {
+      "coverage": 0.2,
+      "accepted_violation_rate": 0.03467741935483871,
+      "accepted_mae": 0.1624201089143753
+    },
+    {
+      "coverage": 0.25,
+      "accepted_violation_rate": 0.032903225806451615,
+      "accepted_mae": 0.15812847018241882
+    },
+    {
+      "coverage": 0.3,
+      "accepted_violation_rate": 0.03064516129032258,
+      "accepted_mae": 0.15398436784744263
+    },
+    {
+      "coverage": 0.35,
+      "accepted_violation_rate": 0.02903225806451613,
+      "accepted_mae": 0.1524660587310791
+    },
+    {
+      "coverage": 0.4,
+      "accepted_violation_rate": 0.032661290322580645,
+      "accepted_mae": 0.15818776190280914
+    },
+    {
+      "coverage": 0.45,
+      "accepted_violation_rate": 0.035483870967741936,
+      "accepted_mae": 0.17720790207386017
+    },
+    {
+      "coverage": 0.5,
+      "accepted_violation_rate": 0.03774193548387097,
+      "accepted_mae": 0.19269920885562897
+    },
+    {
+      "coverage": 0.55,
+      "accepted_violation_rate": 0.04252199413489736,
+      "accepted_mae": 0.20479904115200043
+    },
+    {
+      "coverage": 0.6,
+      "accepted_violation_rate": 0.04516129032258064,
+      "accepted_mae": 0.21529173851013184
+    },
+    {
+      "coverage": 0.65,
+      "accepted_violation_rate": 0.04838709677419355,
+      "accepted_mae": 0.2238035947084427
+    },
+    {
+      "coverage": 0.7,
+      "accepted_violation_rate": 0.052534562211981564,
+      "accepted_mae": 0.23074251413345337
+    },
+    {
+      "coverage": 0.75,
+      "accepted_violation_rate": 0.05698924731182796,
+      "accepted_mae": 0.2370510995388031
+    },
+    {
+      "coverage": 0.8,
+      "accepted_violation_rate": 0.06048387096774194,
+      "accepted_mae": 0.24251630902290344
+    },
+    {
+      "coverage": 0.85,
+      "accepted_violation_rate": 0.06148007590132827,
+      "accepted_mae": 0.24836662411689758
+    },
+    {
+      "coverage": 0.9,
+      "accepted_violation_rate": 0.06523297491039426,
+      "accepted_mae": 0.25370311737060547
+    },
+    {
+      "coverage": 0.95,
+      "accepted_violation_rate": 0.06774193548387097,
+      "accepted_mae": 0.25954174995422363
+    },
+    {
+      "coverage": 1.0,
+      "accepted_violation_rate": 0.07096774193548387,
+      "accepted_mae": 0.2663690745830536
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "calibration_set": "val_conf",
+  "calibration_voxels": 12288000,
+  "90pct": {
+    "abs_residual_quantile_K": 0.633270263671875,
+    "interval_width_K": 1.26654052734375,
+    "test_voxel_coverage": 0.901905280219184,
+    "target_coverage": 0.9
+  },
+  "95pct": {
+    "abs_residual_quantile_K": 0.854034423828125,
+    "interval_width_K": 1.70806884765625,
+    "test_voxel_coverage": 0.9504014756944444,
+    "target_coverage": 0.95
+  }
+}

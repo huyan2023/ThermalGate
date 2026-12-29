@@ -1,0 +1,26 @@
+schema_version: s1-3d-v1
+model:
+  name: UNet3D
+  base_channels: 16
+  in_channels: 13
+  out_channels: 1
+data:
+  root: data/S1/s1_unified
+  cases: [HS_OC_refine1, HS_OC_refine2]
+  size: 128
+  depth: 4
+training:
+  device: cuda
+  batch_size: 16
+  epochs: 20
+  lr: 3.0e-5
+  precision: amp
+loss:
+  mse: 1.0
+  l1: 0.2
+  hotspot_weight: 2.0
+  topk_ratio: 0.001
+  gradient_weight: 0.2
+  hs_oc_top_layer_weight: 3.0
+  hard_sample_ratio: 0.3
+  use_valid_layer_mask: true

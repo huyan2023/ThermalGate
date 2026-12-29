@@ -1,0 +1,13 @@
+schema_version: s1-3d-v1
+data:
+  root: data/S1/s1_unified
+  split: test
+checkpoint: checkpoints/s1_3dunet_baseline/best_model.pt
+model:
+  base_channels: 16
+  in_channels: 13
+batch_size: 32
+device: cuda
+metrics: [MAE, RMSE, MaxAE, P95_MAE, ETmax, Top50]
+use_valid_layer_mask: true
+per_case: true

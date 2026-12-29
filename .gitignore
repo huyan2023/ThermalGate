@@ -1,0 +1,71 @@
+# Python / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Data and model artifacts (weights are hosted externally)
+data/*
+!data/README.md
+checkpoints/*
+!checkpoints/README.md
+*.pt
+*.npz
+*.parquet
+*.mat
+*.tar.gz
+
+# Third-party / downloaded caches
+OpenTherm/
+ChipTherm/
+trained_checkpoints/
+trained_checkpoints_download/
+deployments/
+
+# Local-only manuscript / reports (not part of the repository content)
+paper/
+reports/
+deliverables/
+delivarables/
+*.log
+*.aux
+*.out
+*.toc
+*.bbl
+*.pdf
+*.zip
+
+# Local helper scripts not part of the repository
+scripts/make_framework_*.py
+scripts/package_release.py
+scripts/generate_reports.py
+
+# thermal_gate result artifacts (if regenerated locally)
+thermal_gate/**/*.npz
+thermal_gate/**/*.pt
+thermal_gate/**/*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.token
+credentials/
+
+# thermal_gate result artifacts (if regenerated locally)
+thermal_gate/advanced_results/
+thermal_gate/chiptherm_results/
+thermal_gate/model_comparison/
+thermal_gate/real_results/
+thermal_gate/*.png
+thermal_gate/*.svg
+thermal_gate/last_report.json

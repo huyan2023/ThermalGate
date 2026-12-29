@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "ThermalGate: Confidence-Gated Selective Simulation for Cross-Package 2.5D/3D-IC Thermal Prediction"
+type: software
+repository-code: "https://github.com/huyan2023/ThermalGate"
+url: "https://github.com/huyan2023/ThermalGate"
+license: MIT
+keywords:
+  - thermal prediction
+  - 3D IC
+  - advanced packaging
+  - selective simulation
+  - uncertainty
+  - out-of-distribution detection

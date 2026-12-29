@@ -1,0 +1,60 @@
+schema_version: s1-3d-v1
+model:
+  name: UNet3D
+  base_channels: 16
+  in_channels: 13
+  out_channels: 1
+data:
+  root: data/S1/s1_unified
+  size: 64
+  depth: 4
+  normalization:
+    power: per_case
+    temperature: global
+  use_case_embedding: true
+training:
+  device: cuda
+  batch_size: 32
+  workers: 2
+  precision: amp
+  seed: 0
+schedule:
+  - name: stabilize
+    epochs: 5
+    lr: 1.0e-4
+    hotspot_weight: 1.0
+    topk_ratio: 0.005
+    gradient_weight: 0.05
+    hs_oc_top_layer_weight: 1.0
+    hard_sample_ratio: 0.0
+  - name: hotspot
+    epochs: 15
+    lr: 7.0e-5
+    hotspot_weight: 2.0
+    topk_ratio: 0.002
+    gradient_weight: 0.1
+    hs_oc_top_layer_weight: 2.0
+    hard_sample_ratio: 0.1
+  - name: hard_mining
+    epochs: 15
+    lr: 3.0e-5
+    hotspot_weight: 2.0
+    topk_ratio: 0.002
+    gradient_weight: 0.1
+    hs_oc_top_layer_weight: 2.0
+    hard_sample_ratio: 0.2
+  - name: cooldown
+    epochs: 5
+    lr: 1.0e-5
+    hotspot_weight: 1.5
+    topk_ratio: 0.003
+    gradient_weight: 0.1
+    hs_oc_top_layer_weight: 1.5
+    hard_sample_ratio: 0.1
+loss:
+  mse: 1.0
+  l1: 0.2
+  use_valid_layer_mask: true
+selection:
+  metric: composite
+  composite: MAE + 0.5*ETmax + 0.2*Top50 + 0.1*P95_MAE

@@ -1,0 +1,51 @@
+{
+  "ood_only": {
+    "threshold": 0.1813346084281017,
+    "accept_rate": 0.5911290322580646,
+    "simulation_saving_rate": 0.40887096774193543,
+    "accepted_mae": 0.21509891748428345,
+    "accepted_violation_rate": 0.04529331514324693,
+    "accepted_violation_ci95": [
+      0.03874488403819918,
+      0.05266030013642565
+    ]
+  },
+  "tta_only": {
+    "threshold": -0.3598228096961975,
+    "accept_rate": 0.0070967741935483875,
+    "simulation_saving_rate": 0.9929032258064516,
+    "accepted_mae": 0.25958243012428284,
+    "accepted_violation_rate": 0.29545454545454547,
+    "accepted_violation_ci95": [
+      0.1590909090909091,
+      0.45454545454545453
+    ]
+  },
+  "physics_only": {
+    "threshold": 1.678647756576538,
+    "accept_rate": 0.8988709677419355,
+    "simulation_saving_rate": 0.10112903225806447,
+    "accepted_mae": 0.2670595943927765,
+    "accepted_violation_rate": 0.045218015431544946,
+    "accepted_violation_ci95": [
+      0.04019379149470662,
+      0.050421675937556074
+    ]
+  },
+  "combined": {
+    "threshold": 0.32377811481739505,
+    "accept_rate": 0.4164516129032258,
+    "simulation_saving_rate": 0.5835483870967741,
+    "accepted_mae": 0.16482225060462952,
+    "accepted_violation_rate": 0.034856700232378,
+    "accepted_violation_ci95": [
+      0.027885360185902403,
+      0.04183772269558481
+    ]
+  },
+  "random_gate_matched": {
+    "accept_rate": 0.4164516129032258,
+    "accepted_violation_rate_mean": 0.07157242447714948,
+    "accepted_violation_rate_std": 0.004035326499653323
+  }
+}

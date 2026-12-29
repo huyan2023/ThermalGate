@@ -1,0 +1,33 @@
+{
+  "protocol": {
+    "s4_test": 3000,
+    "s5_zero_shot": 5000,
+    "metric_units": "K"
+  },
+  "models": {
+    "RFF ensemble": {
+      "s4_mae": 3.9324,
+      "s4_etmax": 4.5839,
+      "s5_mae": 24.0634,
+      "s5_etmax": 32.4558,
+      "s5_top50": 25.2877,
+      "failure_auroc": 0.688
+    },
+    "U-Net x3": {
+      "s4_mae": 0.8296,
+      "s4_etmax": 0.6335,
+      "s5_mae": 18.444,
+      "s5_etmax": 25.6286,
+      "s5_top50": 19.4241,
+      "failure_auroc": 0.9035
+    },
+    "U-FNO": {
+      "s4_mae": 0.7213,
+      "s4_etmax": 0.5351,
+      "s5_mae": 27.536,
+      "s5_etmax": 34.4328,
+      "s5_top50": 29.0797,
+      "failure_auroc": 0.8547
+    }
+  }
+}

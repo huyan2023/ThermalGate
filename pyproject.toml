@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermalgate"
+version = "0.1.0"
+description = "Confidence-gated selective simulation for cross-package 2.5D/3D-IC thermal prediction"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["thermal prediction", "3D IC", "advanced packaging", "selective simulation", "OOD", "uncertainty"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.23",
+    "matplotlib>=3.6",
+    "h5py>=3.8",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+    "huggingface_hub>=0.20",
+    "pyarrow>=12",
+    "torch>=2.0",
+    "safetensors>=0.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5", "build>=1.0", "python-docx>=1.1", "python-pptx>=1.0", "PyYAML>=6"]
+report = ["python-docx>=1.1", "python-pptx>=1.0"]
+
+[project.scripts]
+thermal-gate-demo = "thermal_gate.app:main"
+
+[tool.setuptools.packages.find]
+include = ["thermal_gate*"]
+
+[tool.setuptools.package-data]
+thermal_gate = ["*.html", "*.js", "*.css"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+# Keep the default gate focused on syntax and undefined-name errors so that the
+# research codebase stays runnable. Additional style rules can be enabled in
+# follow-up passes.
+select = ["E9", "F63", "F7", "F82"]

@@ -1,0 +1,749 @@
+{
+  "feature_shift": {
+    "power_max": {
+      "source_mean": 150.1999969482422,
+      "source_std": 98.09974670410156,
+      "target_mean": 101.70497131347656,
+      "target_std": 98.85491180419922,
+      "standardized_shift": -0.49434404535770016
+    },
+    "log_count": {
+      "source_mean": 7.586480140686035,
+      "source_std": 0.20001575350761414,
+      "target_mean": 7.486773490905762,
+      "target_std": 0.4092782139778137,
+      "standardized_shift": -0.49849398126524996
+    },
+    "log_total_power": {
+      "source_mean": 11.649600982666016,
+      "source_std": 1.0843180418014526,
+      "target_mean": 11.039323806762695,
+      "target_std": 1.069199800491333,
+      "standardized_shift": -0.5628211943486648
+    },
+    "cx": {
+      "source_mean": 30.51347541809082,
+      "source_std": 6.257066249847412,
+      "target_mean": 30.92164421081543,
+      "target_std": 6.933207988739014,
+      "standardized_shift": 0.06523325410999603
+    },
+    "cy": {
+      "source_mean": 30.947418212890625,
+      "source_std": 6.6693620681762695,
+      "target_mean": 30.709800720214844,
+      "target_std": 8.760683059692383,
+      "standardized_shift": -0.03562821904271413
+    },
+    "sx": {
+      "source_mean": 14.764690399169922,
+      "source_std": 3.293329954147339,
+      "target_mean": 13.171481132507324,
+      "target_std": 4.352375030517578,
+      "standardized_shift": -0.48376849218295825
+    },
+    "sy": {
+      "source_mean": 14.958599090576172,
+      "source_std": 2.954232931137085,
+      "target_mean": 13.642026901245117,
+      "target_std": 4.384002208709717,
+      "standardized_shift": -0.4456561887889624
+    },
+    "conductivity": {
+      "source_mean": 49.806434631347656,
+      "source_std": 9.562013626098633,
+      "target_mean": 47.7730827331543,
+      "target_std": 16.595979690551758,
+      "standardized_shift": -0.21264892286190268
+    },
+    "ambient": {
+      "source_mean": 313.2142028808594,
+      "source_std": 8.662181854248047,
+      "target_mean": 313.0476379394531,
+      "target_std": 8.6404447555542,
+      "standardized_shift": -0.01922898228064046
+    },
+    "log_h": {
+      "source_mean": 8.068063735961914,
+      "source_std": 1.0647741556167603,
+      "target_mean": 8.062445640563965,
+      "target_std": 1.0510225296020508,
+      "standardized_shift": -0.005276325841528962
+    },
+    "rconv": {
+      "source_mean": 0.022110549733042717,
+      "source_std": 0.02954956516623497,
+      "target_mean": 0.01878753863275051,
+      "target_std": 0.021944373846054077,
+      "standardized_shift": -0.11245549533953121
+    },
+    "width": {
+      "source_mean": 22.049999237060547,
+      "source_std": 5.354670524597168,
+      "target_mean": 23.780000686645508,
+      "target_std": 7.653534412384033,
+      "standardized_shift": 0.32308270720205073
+    },
+    "height": {
+      "source_mean": 21.899999618530273,
+      "source_std": 6.220128536224365,
+      "target_mean": 23.65000343322754,
+      "target_std": 7.568817615509033,
+      "standardized_shift": 0.281345281568438
+    }
+  },
+  "correlation_shift": [
+    {
+      "pair": "log_total_power~height",
+      "source": 0.6300319829674463,
+      "target": -0.9024153545881063,
+      "absolute_change": 1.5324473375555527
+    },
+    {
+      "pair": "log_total_power~width",
+      "source": 0.6156397314964399,
+      "target": -0.9008563788444669,
+      "absolute_change": 1.5164961103409067
+    },
+    {
+      "pair": "power_max~width",
+      "source": 0.5495801002816935,
+      "target": -0.6198997078276914,
+      "absolute_change": 1.169479808109385
+    },
+    {
+      "pair": "power_max~height",
+      "source": 0.5285540526416164,
+      "target": -0.6169858596991089,
+      "absolute_change": 1.1455399123407253
+    },
+    {
+      "pair": "conductivity~height",
+      "source": 0.22124093898386002,
+      "target": -0.868372075034694,
+      "absolute_change": 1.089613014018554
+    },
+    {
+      "pair": "log_count~height",
+      "source": 0.22175659106761728,
+      "target": -0.838684414681924,
+      "absolute_change": 1.0604410057495413
+    },
+    {
+      "pair": "conductivity~width",
+      "source": 0.15097782590750322,
+      "target": -0.8826593574388257,
+      "absolute_change": 1.033637183346329
+    },
+    {
+      "pair": "log_count~width",
+      "source": 0.14621500260658896,
+      "target": -0.8553621655131277,
+      "absolute_change": 1.0015771681197168
+    },
+    {
+      "pair": "log_total_power~rconv",
+      "source": -0.3905094181535686,
+      "target": 0.3460307838726481,
+      "absolute_change": 0.7365402020262166
+    },
+    {
+      "pair": "power_max~rconv",
+      "source": -0.31381689427472403,
+      "target": 0.24842556116339662,
+      "absolute_change": 0.5622424554381207
+    },
+    {
+      "pair": "conductivity~rconv",
+      "source": -0.13357758422561045,
+      "target": 0.39976990433028337,
+      "absolute_change": 0.5333474885558938
+    },
+    {
+      "pair": "log_count~rconv",
+      "source": -0.1285637099535468,
+      "target": 0.39160702733572467,
+      "absolute_change": 0.5201707372892714
+    },
+    {
+      "pair": "cy~width",
+      "source": -0.13399472774636154,
+      "target": 0.22811782322923296,
+      "absolute_change": 0.36211255097559447
+    },
+    {
+      "pair": "log_count~cy",
+      "source": 0.08383490152871655,
+      "target": -0.2686249337138909,
+      "absolute_change": 0.35245983524260743
+    },
+    {
+      "pair": "cy~conductivity",
+      "source": 0.07553077646389082,
+      "target": -0.2627830573566304,
+      "absolute_change": 0.3383138338205212
+    },
+    {
+      "pair": "cy~height",
+      "source": -0.1034343813967746,
+      "target": 0.22282099250090365,
+      "absolute_change": 0.3262553738976782
+    },
+    {
+      "pair": "log_count~cx",
+      "source": 0.08364869696782509,
+      "target": -0.15582475470406287,
+      "absolute_change": 0.23947345167188797
+    },
+    {
+      "pair": "sy~width",
+      "source": -0.16271493731737652,
+      "target": 0.07417153160680784,
+      "absolute_change": 0.23688646892418436
+    },
+    {
+      "pair": "cx~conductivity",
+      "source": 0.07009650777199217,
+      "target": -0.16236247930756206,
+      "absolute_change": 0.23245898707955423
+    },
+    {
+      "pair": "power_max~log_count",
+      "source": 0.2761200910851034,
+      "target": 0.500527152592292,
+      "absolute_change": 0.2244070615071886
+    },
+    {
+      "pair": "sx~sy",
+      "source": 0.4071510044342959,
+      "target": 0.6212206904627102,
+      "absolute_change": 0.2140696860284143
+    },
+    {
+      "pair": "power_max~log_total_power",
+      "source": 0.916014950674572,
+      "target": 0.7118822358872772,
+      "absolute_change": 0.20413271478729478
+    },
+    {
+      "pair": "sy~height",
+      "source": -0.09317057101040885,
+      "target": 0.09169881129101261,
+      "absolute_change": 0.18486938230142147
+    },
+    {
+      "pair": "sx~width",
+      "source": -0.17483251873974057,
+      "target": 0.009632811111662283,
+      "absolute_change": 0.18446532985140285
+    },
+    {
+      "pair": "power_max~cy",
+      "source": -0.12666797884609543,
+      "target": -0.30863506919369665,
+      "absolute_change": 0.18196709034760122
+    },
+    {
+      "pair": "power_max~sy",
+      "source": -0.3126219720965224,
+      "target": -0.49291015144376354,
+      "absolute_change": 0.18028817934724112
+    },
+    {
+      "pair": "cx~sx",
+      "source": 0.15853246933982498,
+      "target": -0.020220930951434016,
+      "absolute_change": 0.178753400291259
+    },
+    {
+      "pair": "cx~width",
+      "source": -0.015516182906177164,
+      "target": 0.15980958071064033,
+      "absolute_change": 0.1753257636168175
+    },
+    {
+      "pair": "log_count~log_total_power",
+      "source": 0.5188580913063199,
+      "target": 0.6928762523802602,
+      "absolute_change": 0.1740181610739403
+    },
+    {
+      "pair": "log_total_power~sx",
+      "source": -0.20720929248439243,
+      "target": -0.04797131051677646,
+      "absolute_change": 0.15923798196761596
+    },
+    {
+      "pair": "power_max~conductivity",
+      "source": 0.32203597709249054,
+      "target": 0.4799087603456217,
+      "absolute_change": 0.15787278325313114
+    },
+    {
+      "pair": "cx~height",
+      "source": 0.005961767630057259,
+      "target": 0.15898044152422017,
+      "absolute_change": 0.1530186738941629
+    },
+    {
+      "pair": "cy~rconv",
+      "source": 0.04715402743016826,
+      "target": -0.10455768130342745,
+      "absolute_change": 0.1517117087335957
+    },
+    {
+      "pair": "log_total_power~conductivity",
+      "source": 0.5546668483163439,
+      "target": 0.6936185489086398,
+      "absolute_change": 0.1389517005922959
+    },
+    {
+      "pair": "power_max~sx",
+      "source": -0.34911111339987627,
+      "target": -0.48204854495053023,
+      "absolute_change": 0.13293743155065396
+    },
+    {
+      "pair": "sx~height",
+      "source": -0.10844141652353988,
+      "target": 0.02345675578421091,
+      "absolute_change": 0.13189817230775078
+    },
+    {
+      "pair": "log_total_power~cy",
+      "source": -0.06476058060229663,
+      "target": -0.18495027539506959,
+      "absolute_change": 0.12018969479277296
+    },
+    {
+      "pair": "cy~sy",
+      "source": 0.17040854625247387,
+      "target": 0.05751490771524514,
+      "absolute_change": 0.11289363853722872
+    },
+    {
+      "pair": "cx~rconv",
+      "source": 0.027247773461725567,
+      "target": -0.07708840673861402,
+      "absolute_change": 0.10433618020033958
+    },
+    {
+      "pair": "log_h~rconv",
+      "source": -0.6629439136010498,
+      "target": -0.7538126693361824,
+      "absolute_change": 0.09086875573513264
+    },
+    {
+      "pair": "power_max~cx",
+      "source": -0.15913105115489648,
+      "target": -0.07327933663471778,
+      "absolute_change": 0.0858517145201787
+    },
+    {
+      "pair": "sy~rconv",
+      "source": 0.07920549444462133,
+      "target": -9.884930269479471e-05,
+      "absolute_change": 0.07930434374731613
+    },
+    {
+      "pair": "cx~cy",
+      "source": 0.14774028977857193,
+      "target": 0.07489523399444711,
+      "absolute_change": 0.07284505578412481
+    },
+    {
+      "pair": "cx~sy",
+      "source": 0.048262063542827596,
+      "target": -0.0178608385415927,
+      "absolute_change": 0.0661229020844203
+    },
+    {
+      "pair": "rconv~height",
+      "source": -0.46903909310964054,
+      "target": -0.40651871448364,
+      "absolute_change": 0.06252037862600052
+    },
+    {
+      "pair": "sy~conductivity",
+      "source": 0.2698621831546224,
+      "target": 0.21404083538629187,
+      "absolute_change": 0.05582134776833053
+    },
+    {
+      "pair": "sx~conductivity",
+      "source": 0.16213310495473743,
+      "target": 0.21718858337036612,
+      "absolute_change": 0.05505547841562869
+    },
+    {
+      "pair": "rconv~width",
+      "source": -0.4604755357799592,
+      "target": -0.40911895525502534,
+      "absolute_change": 0.05135658052493386
+    },
+    {
+      "pair": "log_count~sy",
+      "source": 0.2981510033356257,
+      "target": 0.24696069834816742,
+      "absolute_change": 0.0511903049874583
+    },
+    {
+      "pair": "log_total_power~sy",
+      "source": -0.1756637737127625,
+      "target": -0.12560537804218508,
+      "absolute_change": 0.05005839567057743
+    },
+    {
+      "pair": "log_count~sx",
+      "source": 0.18965142683496194,
+      "target": 0.23938790735800336,
+      "absolute_change": 0.049736480523041415
+    },
+    {
+      "pair": "sx~log_h",
+      "source": 0.002795621143955317,
+      "target": -0.040113544519496905,
+      "absolute_change": 0.04290916566345222
+    },
+    {
+      "pair": "sx~rconv",
+      "source": 0.06306045438676125,
+      "target": 0.02863854112211139,
+      "absolute_change": 0.034421913264649856
+    },
+    {
+      "pair": "log_total_power~cx",
+      "source": -0.09909663099166607,
+      "target": -0.12423988433916075,
+      "absolute_change": 0.025143253347494676
+    },
+    {
+      "pair": "cy~ambient",
+      "source": 0.01221001809721497,
+      "target": -0.01040756972916319,
+      "absolute_change": 0.022617587826378162
+    },
+    {
+      "pair": "sx~ambient",
+      "source": 0.0017292481367464356,
+      "target": -0.01963661307019175,
+      "absolute_change": 0.021365861206938185
+    },
+    {
+      "pair": "log_total_power~log_h",
+      "source": 0.0023142582485309185,
+      "target": -0.01893284651633947,
+      "absolute_change": 0.02124710476487039
+    },
+    {
+      "pair": "log_count~log_h",
+      "source": -0.00839239994216898,
+      "target": -0.02848650759471125,
+      "absolute_change": 0.02009410765254227
+    },
+    {
+      "pair": "conductivity~log_h",
+      "source": -0.008452286015845044,
+      "target": -0.028104984800508725,
+      "absolute_change": 0.01965269878466368
+    },
+    {
+      "pair": "cx~log_h",
+      "source": -0.0064257992755789054,
+      "target": 0.009551664392100314,
+      "absolute_change": 0.015977463667679218
+    },
+    {
+      "pair": "width~height",
+      "source": 0.9864369482928566,
+      "target": 0.9994784710454748,
+      "absolute_change": 0.013041522752618273
+    },
+    {
+      "pair": "sy~log_h",
+      "source": -0.004172923269143887,
+      "target": -0.0157864501792896,
+      "absolute_change": 0.011613526910145715
+    },
+    {
+      "pair": "cx~ambient",
+      "source": -0.0012372821004052292,
+      "target": -0.012545465759889766,
+      "absolute_change": 0.011308183659484538
+    },
+    {
+      "pair": "log_h~width",
+      "source": 0.01257088170989509,
+      "target": 0.023576898915389,
+      "absolute_change": 0.01100601720549391
+    },
+    {
+      "pair": "power_max~log_h",
+      "source": -0.0008718594166904484,
+      "target": 0.009737397866426538,
+      "absolute_change": 0.010609257283116987
+    },
+    {
+      "pair": "power_max~ambient",
+      "source": -0.005221215765518939,
+      "target": 0.005149452735760359,
+      "absolute_change": 0.010370668501279299
+    },
+    {
+      "pair": "log_h~height",
+      "source": 0.013150220715811753,
+      "target": 0.023161507197637907,
+      "absolute_change": 0.010011286481826155
+    },
+    {
+      "pair": "ambient~height",
+      "source": 0.0050129895487481795,
+      "target": -0.004441784371693848,
+      "absolute_change": 0.009454773920442028
+    },
+    {
+      "pair": "log_total_power~ambient",
+      "source": -0.0015078555103283304,
+      "target": 0.006858284635818416,
+      "absolute_change": 0.008366140146146747
+    },
+    {
+      "pair": "sy~ambient",
+      "source": 0.011697687247245517,
+      "target": 0.0033354808841738162,
+      "absolute_change": 0.008362206363071702
+    },
+    {
+      "pair": "ambient~width",
+      "source": 0.003454669857043232,
+      "target": -0.0039999179293638155,
+      "absolute_change": 0.0074545877864070475
+    },
+    {
+      "pair": "log_count~ambient",
+      "source": 0.0024619868508824762,
+      "target": -0.0035860969987760506,
+      "absolute_change": 0.006048083849658527
+    },
+    {
+      "pair": "ambient~log_h",
+      "source": 0.011252611517452698,
+      "target": 0.006435600624059208,
+      "absolute_change": 0.00481701089339349
+    },
+    {
+      "pair": "conductivity~ambient",
+      "source": -2.5449831304760462e-05,
+      "target": -0.004341458035530634,
+      "absolute_change": 0.004316008204225874
+    },
+    {
+      "pair": "ambient~rconv",
+      "source": -0.015488442692564648,
+      "target": -0.018148612301964573,
+      "absolute_change": 0.002660169609399925
+    },
+    {
+      "pair": "cy~log_h",
+      "source": -0.008126377073343523,
+      "target": -0.006360210809886907,
+      "absolute_change": 0.0017661662634566155
+    },
+    {
+      "pair": "log_count~conductivity",
+      "source": 0.9930996694481619,
+      "target": 0.9935411626934137,
+      "absolute_change": 0.0004414932452518894
+    },
+    {
+      "pair": "cy~sx",
+      "source": 0.15421776197477122,
+      "target": 0.15388335658861674,
+      "absolute_change": 0.00033440538615447934
+    }
+  ],
+  "models": {
+    "RFF": {
+      "per_case": {
+        "Case11": {
+          "mae": 17.774764410796816,
+          "rmse": 21.54907464220777,
+          "bias": 13.485465947933646,
+          "error_std": 16.80787988125104,
+          "bias_squared_fraction": 0.39162883662216086,
+          "ood_mean": 5.665719985961914,
+          "truth_rise_mean": 9.593642234802246
+        },
+        "Case12": {
+          "mae": 14.890661982935988,
+          "rmse": 17.71268524170864,
+          "bias": -14.629530123645392,
+          "error_std": 9.98579325007256,
+          "bias_squared_fraction": 0.682168944899874,
+          "ood_mean": 2.3310816287994385,
+          "truth_rise_mean": 29.910127639770508
+        },
+        "Case13": {
+          "mae": 44.62043399420408,
+          "rmse": 47.18383555800909,
+          "bias": 44.558605968230054,
+          "error_std": 15.519180781641092,
+          "bias_squared_fraction": 0.8918189727182101,
+          "ood_mean": 6.515413761138916,
+          "truth_rise_mean": 3.467477321624756
+        },
+        "Case14": {
+          "mae": 12.846879594969257,
+          "rmse": 16.04901504495792,
+          "bias": 11.570956619173785,
+          "error_std": 11.121323969316064,
+          "bias_squared_fraction": 0.5198065676083028,
+          "ood_mean": 4.960057735443115,
+          "truth_rise_mean": 11.005881309509277
+        },
+        "Case15": {
+          "mae": 30.184260104469978,
+          "rmse": 35.85639881869183,
+          "bias": 30.15914146161522,
+          "error_std": 19.39349175737492,
+          "bias_squared_fraction": 0.7074644299949049,
+          "ood_mean": 3.5725669860839844,
+          "truth_rise_mean": 8.413111686706543
+        }
+      },
+      "risk_diagnostics": {
+        "spearman_ood_mae": 0.3936052956285514,
+        "spearman_power_mae": -0.23632040643679797
+      }
+    },
+    "U-Net x3": {
+      "per_case": {
+        "Case11": {
+          "mae": 25.613351821899414,
+          "rmse": 29.383394241333008,
+          "bias": 25.605815887451172,
+          "error_std": 14.412714833679084,
+          "bias_squared_fraction": 0.7594044928900567,
+          "ood_mean": 5.665719985961914,
+          "truth_rise_mean": 9.593642234802246
+        },
+        "Case12": {
+          "mae": 4.028674602508545,
+          "rmse": 5.712507724761963,
+          "bias": -1.9398139715194702,
+          "error_std": 5.373069061488636,
+          "bias_squared_fraction": 0.11530987474778741,
+          "ood_mean": 2.3310816287994385,
+          "truth_rise_mean": 29.910127639770508
+        },
+        "Case13": {
+          "mae": 35.6910400390625,
+          "rmse": 43.12876892089844,
+          "bias": 35.69024658203125,
+          "error_std": 24.213596982038702,
+          "bias_squared_fraction": 0.684801458666707,
+          "ood_mean": 6.515413761138916,
+          "truth_rise_mean": 3.467477321624756
+        },
+        "Case14": {
+          "mae": 12.357539176940918,
+          "rmse": 13.711058616638184,
+          "bias": 11.395009994506836,
+          "error_std": 7.625423732302879,
+          "bias_squared_fraction": 0.6906960260574414,
+          "ood_mean": 4.960057735443115,
+          "truth_rise_mean": 11.005881309509277
+        },
+        "Case15": {
+          "mae": 14.5293550491333,
+          "rmse": 19.04538345336914,
+          "bias": 14.52126407623291,
+          "error_std": 12.323135971650286,
+          "bias_squared_fraction": 0.5813386710516332,
+          "ood_mean": 3.5725669860839844,
+          "truth_rise_mean": 8.413111686706543
+        }
+      },
+      "risk_diagnostics": {
+        "spearman_ood_mae": 0.7201339868732091,
+        "spearman_power_mae": -0.35577487107137395
+      }
+    },
+    "U-FNO": {
+      "per_case": {
+        "Case11": {
+          "mae": 61.66427230834961,
+          "rmse": 64.55396270751953,
+          "bias": 61.664276123046875,
+          "error_std": 19.097913122761117,
+          "bias_squared_fraction": 0.9124762125095742,
+          "ood_mean": 5.665719985961914,
+          "truth_rise_mean": 9.593642234802246
+        },
+        "Case12": {
+          "mae": 6.030805587768555,
+          "rmse": 8.47374153137207,
+          "bias": -4.962436199188232,
+          "error_std": 6.868660795901221,
+          "bias_squared_fraction": 0.34295692448731324,
+          "ood_mean": 2.3310816287994385,
+          "truth_rise_mean": 29.910127639770508
+        },
+        "Case13": {
+          "mae": 16.92133331298828,
+          "rmse": 21.13884925842285,
+          "bias": 16.91757583618164,
+          "error_std": 12.674636408238884,
+          "bias_squared_fraction": 0.6404920497403284,
+          "ood_mean": 6.515413761138916,
+          "truth_rise_mean": 3.467477321624756
+        },
+        "Case14": {
+          "mae": 16.48499298095703,
+          "rmse": 20.4509220123291,
+          "bias": 15.64799690246582,
+          "error_std": 13.167395720437423,
+          "bias_squared_fraction": 0.5854527029753935,
+          "ood_mean": 4.960057735443115,
+          "truth_rise_mean": 11.005881309509277
+        },
+        "Case15": {
+          "mae": 36.57859420776367,
+          "rmse": 40.91073226928711,
+          "bias": 36.57859802246094,
+          "error_std": 18.321979035341254,
+          "bias_squared_fraction": 0.7994281099398151,
+          "ood_mean": 3.5725669860839844,
+          "truth_rise_mean": 8.413111686706543
+        }
+      },
+      "risk_diagnostics": {
+        "spearman_ood_mae": 0.36080385932213227,
+        "spearman_power_mae": -0.7246572559573001
+      }
+    }
+  },
+  "adaptation": {
+    "RFF": {
+      "zero_shot": 24.153092803661874,
+      "case_affine_k10": 6.965315765653114,
+      "case_affine_k50": 6.810784058806338,
+      "case_affine_k100": 6.749932614524612,
+      "case_affine_k500": 6.742293540169481
+    },
+    "U-Net x3": {
+      "zero_shot": 18.641475677490234,
+      "case_affine_k10": 5.061484336853027,
+      "case_affine_k50": 4.93244743347168,
+      "case_affine_k100": 4.901900291442871,
+      "case_affine_k500": 4.895901203155518
+    },
+    "U-FNO": {
+      "zero_shot": 27.605316162109375,
+      "case_affine_k10": 5.320529460906982,
+      "case_affine_k50": 5.071683406829834,
+      "case_affine_k100": 5.048922538757324,
+      "case_affine_k500": 5.039887428283691
+    }
+  }
+}
